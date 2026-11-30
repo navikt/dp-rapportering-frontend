@@ -285,8 +285,8 @@ importers:
         specifier: 8.3.0
         version: 8.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       remeda:
-        specifier: 2.62.2
-        version: 2.62.2
+        specifier: 2.62.3
+        version: 2.62.3
       tiny-invariant:
         specifier: 1.3.3
         version: 1.3.3
@@ -3139,8 +3139,8 @@ packages:
     resolution: {integrity: sha512-dYqgNSZbDwkaJ2ceRd9ojCGjBq+mOm9LmtXnAnEGyHhN/5R7iDW2TRw3h+o/jCFxus3P2LfWIIiwowAjANm7IA==}
     engines: {node: '>= 0.4'}
 
-  remeda@2.62.2:
-    resolution: {integrity: sha512-yhYfowrECXAgq0Izf4ucBIxBMUnHZQmqlV7h0483V2Ej8sjGwI2qivOvJB2Yiaqo16xP/okIhv7X9jjT0Vla2Q==}
+  remeda@2.62.3:
+    resolution: {integrity: sha512-7rebeLjgp2yBshmygFQ8OvXl1y9vL7iFdY/8yjjQod/8eRMnik/drFDAlcjKRS8uIGJmRzIBRC0j2ZWygct2jg==}
     engines: {node: '>=18.0.0'}
 
   require-in-the-middle@8.0.1:
@@ -6691,7 +6691,7 @@ snapshots:
       gopd: 1.2.0
       set-function-name: 2.0.2
 
-  remeda@2.62.2: {}
+  remeda@2.62.3: {}
 
   require-in-the-middle@8.0.1:
     dependencies:
