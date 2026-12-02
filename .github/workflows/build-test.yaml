@@ -36,12 +36,15 @@ jobs:
       packages: write
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: pnpm/action-setup@v6.1.0
+      - name: Read pnpm version from package.json
+        id: pnpm-version
+        run: echo "version=$(jq -r '.packageManager' package.json | cut -d'@' -f2)" >> "$GITHUB_OUTPUT"
+      - uses: pnpm/action-setup@v6.1.1
         with:
-          version: '12.5.1'
-      - uses: actions/setup-node@v7.0.0
+          version: ${{ steps.pnpm-version.outputs.version }}
+      - uses: actions/setup-node@v7.2.0
         with:
-          node-version: '24.x'
+          node-version: '26.x'
           cache: 'pnpm'
           registry-url: 'https://npm.pkg.github.com'
 
@@ -54,7 +57,7 @@ jobs:
       - run: pnpm run build
 
       - name: docker-build-push
-        uses: nais/docker-build-push@v0
+        uses: nais/docker-build-push@v1
         id: docker-build-push
         with:
           team: teamdagpenger

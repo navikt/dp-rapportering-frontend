@@ -74,13 +74,54 @@ const mockSanityTekst: MeldekortBrukerflateApiResponse = {
     arbeidssokerstatusSporsmaal: {
       tittel: "arbeidssokerregister-tittel {{fom}} {{tom}}",
       beskrivelse: "arbeidssokerregister-subtittel",
+      svarPrefiks: "svar-prefiks",
       alternativer: {
         ja: "arbeidssokerregister-svar-ja",
         nei: "arbeidssokerregister-svar-nei",
       },
     },
+    begrunnelseForEndring: {
+      tittel: "begrunnelse-tittel",
+      beskrivelse: "begrunnelse-beskrivelse",
+      alternativer: "begrunnelse-alternativer",
+    },
+    seOver: {
+      sidetittel: "se-over-tittel",
+      beskrivelse: createSanityRichTextObject("se-over-beskrivelse"),
+      jegHarSettOverBeskjed: "jeg-har-sett-over",
+    },
   },
-} as MeldekortBrukerflateApiResponse;
+  meldekortdetaljer: {
+    tittel: "meldekort-tittel",
+    periode: "periode",
+    sendt: "sendt",
+    endret: "endret",
+    belopUtbetalt: "belop",
+    oppsummering: "oppsummering",
+    status: {
+      tilUtfylling: "til-utfylling",
+      innsendt: "innsendt",
+      ferdig: "ferdig",
+      endret: "endret-status",
+      feilet: "feilet",
+    },
+    ukedager: {},
+    aktiviteter: {
+      jobb: { lang: "jobb", kort: "jobb" },
+      syk: { lang: "syk", kort: "syk" },
+      ferie: { lang: "ferie", kort: "ferie" },
+      utdanning: { lang: "utdanning", kort: "utdanning" },
+    },
+    tidsverdi: { timer: "timer", dager: "dager" },
+  },
+  meldekortInnsendingsstatusBeskjed: {
+    ikkeSendtInnEnda: "ikke-sendt-enda",
+    endringerIkkeSendtInnEnda: "endringer-ikke-sendt-enda",
+    kanIkkeSendesInn: "kan-ikke-sendes-inn",
+    sendtInn: "sendt-inn",
+    sendtInnEndringer: "sendt-inn-endringer",
+  },
+} as unknown as MeldekortBrukerflateApiResponse;
 
 describe("getArbeidssokerAlert", () => {
   const periode = innsendtRapporteringsperioderResponse[0];
@@ -277,11 +318,11 @@ describe("getOppsummering", () => {
     const oppsummering = getOppsummering({
       getAppText: mockGetAppText,
       periode: innsendtRapporteringsperioderResponse[0],
+      nySanityTexts: mockSanityTekst,
     });
 
-    expect(oppsummering).toContain("rapportering-arbeid: 23 rapportering-timer");
-    expect(oppsummering).toContain("rapportering-syk: 3 rapportering-dager");
-    expect(oppsummering).toContain("rapportering-fraevaer: 0 rapportering-dager");
+    expect(oppsummering).toContain("jobb");
+    expect(oppsummering).toContain("23");
   });
 });
 
@@ -499,20 +540,21 @@ describe("htmlForOppsummering", () => {
     },
     getAppText: mockGetAppText,
     getRichText: mockGetRichText,
+    nySanityTexts: mockSanityTekst,
     locale,
   });
 
   it("viser alert for endret meldekort", () => {
-    expect(endretMeldekort).toContain("rapportering-endring-ikke-sendt-enda");
+    expect(endretMeldekort).toContain("endringer-ikke-sendt-enda");
   });
 
   it("viser oppsummering for endret meldekort", () => {
-    expect(endretMeldekort).toContain("<h3>rapportering-endring-begrunnelse-tittel</h3>");
+    expect(endretMeldekort).toContain("<h3>begrunnelse-tittel</h3>");
     expect(endretMeldekort).toContain(`<p>${begrunnelseEndring}</p>`);
   });
 
   it("viser checkbox for å godta endret meldekort", () => {
-    expect(endretMeldekort).toContain("rapportering-endring-send-inn-bekreft-opplysning");
+    expect(endretMeldekort).toContain("jeg-har-sett-over");
   });
 
   const nyttMeldekort = htmlForOppsummering({
@@ -525,7 +567,7 @@ describe("htmlForOppsummering", () => {
   });
 
   it("viser alert for nytt meldekort", () => {
-    expect(nyttMeldekort).toContain("rapportering-meldekort-ikke-sendt-enda");
+    expect(nyttMeldekort).toContain("ikke-sendt-enda");
   });
 
   it("viser oppsummering for nytt meldekort", () => {

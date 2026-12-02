@@ -1,6 +1,10 @@
-FROM node:24-alpine@sha256:ebfe2f90462722a7a4de65e91990e97fe0d401c70e0e762c5b53302f905ec1c1 AS node
-RUN corepack enable
-RUN corepack prepare pnpm@12.5.1 --activate
+FROM node:26-alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f AS node
+RUN npm install -g corepack@latest --force && corepack enable
+
+WORKDIR /app
+COPY ./package.json ./
+
+RUN corepack prepare pnpm --activate
 RUN pnpm config set @navikt:registry=https://npm.pkg.github.com
 
 
@@ -43,7 +47,7 @@ COPY --from=app-build /app/build /
 
 
 # runtime
-FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/node:26@sha256:a2ba6315a00862105dd353072044d14b10fd0cd6bb2132cbb72bd3b6da395103 AS runtime
+FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/node:26@sha256:dc85ea6ae1dc11dedc8de52b3f9d1d4a9777a1a0dde88ba426a181c1a49b900e AS runtime
 WORKDIR /app
 
 ARG NODE_ENV=production
