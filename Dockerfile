@@ -56,4 +56,4 @@ COPY ./server.mjs ./server.mjs
 COPY --from=app-build /app/build/ ./build/
 COPY --from=app-dependencies /app/node_modules ./node_modules
 
-CMD ["node", "./server.mjs"]
+CMD ["./server.mjs"]
