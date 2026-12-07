@@ -29,7 +29,7 @@ beforeEach(() => {
   server.resetHandlers();
   vi.mocked(erNyArbeidssokerstatusFlytAktiv).mockResolvedValue(false);
 });
-beforeAll(() => server.listen({ onUnhandledRequest: "error" }));
+beforeAll(() => server.listen({ onUnhandledFrame: "error" }));
 afterAll(() => server.close());
 
 describe("rapporteringsperiode.server", () => {

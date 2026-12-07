@@ -1,6 +1,10 @@
-FROM node:24-alpine@sha256:8a32c8cf649a49915a66e81e7a609223c708d0adabf288ee3f4077d765542f85 AS node
-RUN corepack enable
-RUN corepack prepare pnpm@12.16.1 --activate
+FROM node:26-alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f AS node
+RUN npm install -g corepack@latest --force && corepack enable
+
+WORKDIR /app
+COPY ./package.json ./
+
+RUN corepack prepare pnpm --activate
 RUN pnpm config set @navikt:registry=https://npm.pkg.github.com
 
 
@@ -43,7 +47,7 @@ COPY --from=app-build /app/build /
 
 
 # runtime
-FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/node:26@sha256:40b0b73a2d7740197ca4d4d9db1785ab3de0a7a89152c063d271e91610f79b15 AS runtime
+FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/node:26@sha256:d68f2e0390b9f6cb6f16f6b38088098bb47abbe9e67d1dfc783acf006898163f AS runtime
 WORKDIR /app
 
 ARG NODE_ENV=production
@@ -52,7 +56,8 @@ ENV TZ="Europe/Oslo"
 EXPOSE 3000
 
 COPY ./package.json ./package.json
+COPY ./server.mjs ./server.mjs
 COPY --from=app-build /app/build/ ./build/
 COPY --from=app-dependencies /app/node_modules ./node_modules
 
-CMD ["./node_modules/@react-router/serve/dist/cli.js", "./build/server/index.js"]
+CMD ["./server.mjs"]
