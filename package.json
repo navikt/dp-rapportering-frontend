@@ -3,7 +3,7 @@
   "private": true,
   "sideEffects": false,
   "type": "module",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "scripts": {
     "build": "react-router build",
     "token": "node token-generator.mjs",
@@ -29,7 +29,7 @@
     "@navikt/nav-dekoratoren-moduler": "4.6.1",
     "@navikt/oasis": "4.2.3",
     "@portabletext/react": "8.0.2",
-    "@portabletext/types": "4.0.2",
+    "@portabletext/types": "4.0.3",
     "@react-router/express": "8.5.3",
     "@react-router/node": "8.5.3",
     "@rvf/react-router": "8.2.1",
@@ -77,7 +77,7 @@
     "@vitejs/plugin-react": "6.3.0",
     "@vitest/coverage-istanbul": "5.1.2",
     "dotenv": "18.0.10",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-jsx-a11y": "6.10.2",
     "eslint-plugin-react": "7.37.5",
@@ -91,7 +91,7 @@
     "prettier": "3.10.1",
     "typescript": "6.0.3",
     "typescript-eslint": "8.74.0",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "vitest": "5.1.2"
   },
   "engines": {
