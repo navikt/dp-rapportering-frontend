@@ -216,8 +216,8 @@ importers:
         specifier: 4.2.3
         version: 4.2.3
       '@portabletext/react':
-        specifier: 8.0.1
-        version: 8.0.1(react@19.3.1)
+        specifier: 8.0.2
+        version: 8.0.2(react@19.3.1)
       '@portabletext/types':
         specifier: 4.0.3
         version: 4.0.3
@@ -947,8 +947,8 @@ packages:
   '@oxc-project/types@0.160.0':
     resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
 
-  '@portabletext/react@8.0.1':
-    resolution: {integrity: sha512-Fy9UxVhppgEckEvczZytg4bBxiPcZIM49NrJ3sizEoz19aNzJWEYoUj7f3TI94907psEk0yfR145eoOgkedM2A==}
+  '@portabletext/react@8.0.2':
+    resolution: {integrity: sha512-D825eu342QAQ379bzUXcSR1XGfwRtORsVZaAA86JCKLlShKjELUedzyd0r2B+FBsD4iJsJELKLwTQFglGdL+tw==}
     engines: {node: '>=22.12'}
     peerDependencies:
       react: ^19
@@ -4158,10 +4158,10 @@ snapshots:
 
   '@oxc-project/types@0.160.0': {}
 
-  '@portabletext/react@8.0.1(react@19.3.1)':
+  '@portabletext/react@8.0.2(react@19.3.1)':
     dependencies:
       '@portabletext/toolkit': 6.1.1
-      '@portabletext/types': 4.0.2
+      '@portabletext/types': 4.0.3
       react: 19.3.1
 
   '@portabletext/toolkit@6.1.1':
