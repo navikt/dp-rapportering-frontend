@@ -29,7 +29,7 @@
     "@navikt/nav-dekoratoren-moduler": "4.6.1",
     "@navikt/oasis": "4.2.3",
     "@portabletext/react": "8.0.1",
-    "@portabletext/types": "4.0.2",
+    "@portabletext/types": "4.0.3",
     "@react-router/express": "8.5.3",
     "@react-router/node": "8.5.3",
     "@rvf/react-router": "8.2.1",
