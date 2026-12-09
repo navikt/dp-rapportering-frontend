@@ -255,8 +255,8 @@ importers:
         specifier: 5.3.0
         version: 5.3.0
       groq:
-        specifier: 6.25.0
-        version: 6.25.0
+        specifier: 6.26.0
+        version: 6.26.0
       html-react-parser:
         specifier: 6.1.10
         version: 6.1.10(@types/react@19.3.3)(react@19.3.1)
@@ -2097,8 +2097,8 @@ packages:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
     engines: {node: '>= 0.4'}
 
-  groq@6.25.0:
-    resolution: {integrity: sha512-omyg6t6oUcqfuitJiYBQ77N5ZyPACKIfweAnnpbHOLuTqgFIF6kSdI4UDLE41jMOms+3gkemFgSYrjkqZb1pYQ==}
+  groq@6.26.0:
+    resolution: {integrity: sha512-Xi01sOMV3q4yuN5mlOKeqOOe/NiYWfqCWD0hMPcUudZRORFdh8wWAjVByouf4YZrJ8G2+/mKctfbXe9U0NZEQA==}
     engines: {node: '>=22.12'}
 
   has-bigints@1.1.0:
@@ -5469,7 +5469,7 @@ snapshots:
 
   gopd@1.2.0: {}
 
-  groq@6.25.0: {}
+  groq@6.26.0: {}
 
   has-bigints@1.1.0: {}
 
