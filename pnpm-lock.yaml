@@ -234,8 +234,8 @@ importers:
         specifier: 7.0.6
         version: 7.0.6(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)(zod@4.6.7)
       '@sanity/client':
-        specifier: 8.17.0
-        version: 8.17.0(vitest@5.1.2)
+        specifier: 8.18.0
+        version: 8.18.0(vitest@5.1.2)
       classnames:
         specifier: 2.5.1
         version: 2.5.1
@@ -1155,8 +1155,8 @@ packages:
     peerDependencies:
       zod: '>= 3.11.0'
 
-  '@sanity/client@8.17.0':
-    resolution: {integrity: sha512-X7qnv2HdKPZUKlrLBRsjw+8yKqjCJd2i2V3cV1CRY5zq9k0wB1mhWpiwXiJhcRTBza8wdQtNSCdQCh8hBoZ71g==}
+  '@sanity/client@8.18.0':
+    resolution: {integrity: sha512-TnTpFoVOpiapDOHgEYwKcqjSB/Pp9ze3WJAX5BJ9BbXrT0bO+XtgoE8XKTszkI3rg8iZcxFPBrEvicZIi9CiHw==}
     engines: {node: '>=22.12.0'}
 
   '@so-ric/colorspace@1.1.6':
@@ -4333,7 +4333,7 @@ snapshots:
       - scheduler
       - use-sync-external-store
 
-  '@sanity/client@8.17.0(vitest@5.1.2)':
+  '@sanity/client@8.18.0(vitest@5.1.2)':
     dependencies:
       eventsource: 5.1.6
       get-it: 9.7.0(vitest@5.1.2)
