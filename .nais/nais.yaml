@@ -75,7 +75,7 @@ spec:
           namespace: nais-system
         - application: dp-rapportering
         - application: nav-dekoratoren
-          namespace: personbruker
+          namespace: navno
   idporten:
     enabled: true
     sidecar:
