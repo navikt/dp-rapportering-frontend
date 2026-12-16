@@ -42,7 +42,7 @@
     "date-fns": "4.4.0",
     "express": "5.3.0",
     "groq": "7.0.0",
-    "html-react-parser": "6.1.10",
+    "html-react-parser": "6.1.11",
     "isbot": "5.2.5",
     "morgan": "1.12.1",
     "msw": "3.0.10",
