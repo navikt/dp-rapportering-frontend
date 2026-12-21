@@ -61,7 +61,7 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@inquirer/prompts": "9.0.0",
+    "@inquirer/prompts": "10.0.0",
     "@react-router/dev": "8.5.4",
     "@react-router/fs-routes": "8.5.4",
     "@testing-library/dom": "10.4.2",
