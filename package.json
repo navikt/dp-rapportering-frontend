@@ -22,7 +22,7 @@
     "@grafana/faro-react": "^2.11.0",
     "@grafana/faro-web-sdk": "^2.11.0",
     "@grafana/faro-web-tracing": "^2.11.0",
-    "@msw/data": "1.1.9",
+    "@msw/data": "1.1.10",
     "@navikt/aksel-icons": "8.24.0",
     "@navikt/ds-css": "8.24.0",
     "@navikt/ds-react": "8.24.0",
