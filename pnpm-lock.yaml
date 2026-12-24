@@ -310,8 +310,8 @@ importers:
         specifier: 10.0.1
         version: 10.0.1(eslint@10.17.0)
       '@inquirer/prompts':
-        specifier: 10.0.0
-        version: 10.0.0(@types/node@26.6.12)
+        specifier: 10.0.1
+        version: 10.0.1(@types/node@26.6.12)
       '@react-router/dev':
         specifier: 8.5.5
         version: 8.5.5(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))
@@ -737,8 +737,8 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/prompts@10.0.0':
-    resolution: {integrity: sha512-xDRnrKMgeDqAmbFa/4p/HtD0WuuF0LuKxhIgbtiUslOncCFqfFwKoco4EsNth+Mp3qh099q8MDEFCcNRPkJflg==}
+  '@inquirer/prompts@10.0.1':
+    resolution: {integrity: sha512-6HUQz5lYbS+ZvfXYgU8R4DV5dXQ9Qaez2wxksyJCMj0urIY0Erc0iCWaPZlrHA+e5X+puEzkxHOOKhg2+ntzWQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     peerDependencies:
       '@types/node': '>=18'
@@ -3953,7 +3953,7 @@ snapshots:
     optionalDependencies:
       '@types/node': 26.6.12
 
-  '@inquirer/prompts@10.0.0(@types/node@26.6.12)':
+  '@inquirer/prompts@10.0.1(@types/node@26.6.12)':
     dependencies:
       '@inquirer/checkbox': 7.0.1(@types/node@26.6.12)
       '@inquirer/confirm': 8.0.1(@types/node@26.6.12)
